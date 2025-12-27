@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #fafaf8;
+  color: #141413;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: white;
+  box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.10), 0px 1px 2px 0px rgba(0, 0, 0, 0.10);
+}
+
+.cheflogo {
+  width: 40px;
+}
+
+.heading{
+  font-size: 1.4rem;
+  font-family: Inter;
+  color: #312e2b;
+  font-weight: 500;
+}
+
+main {
+  padding: 2rem 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.ingredient-wrapper {
+  width: 100%;
+  max-width: 720px;
+}
+
+/* ---------- FORM ---------- */
+
+.ingredient-form {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.ingredient-form input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #d1d1d1;
+  outline: none;
+}
+
+.ingredient-form input:focus {
+  border-color: #000;
+}
+
+.ingredient-form button {
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #141413;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ingredient-form button::before {
+  content: "+ ";
+}
+
+.ingredient-form button:hover {
+  opacity: 0.9;
+}
+
+.ingredient-form button:active {
+  transform: scale(0.95,0.95);
+}
+
+/* ---------- INGREDIENTS LIST ---------- */
+
+section {
+  margin-top: 2.5rem;
+}
+
+section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.ingredient-list {
+  padding-left: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.ingredient-list li {
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+/* ---------- GET RECIPE CARD ---------- */
+
+.get-recipe-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #eeeeea;
+  padding: 1.5rem;
+  border-radius: 12px;
+  gap: 1rem;
+}
+
+.get-recipe-container h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.2rem;
+}
+
+.get-recipe-container p {
+  margin: 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.get-recipe-container button {
+  background-color: #d17557;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.25rem;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.get-recipe-container button:hover {
+  opacity: 0.9;
+}
+
+.get-recipe-container button:active{
+  transform: scale(0.95,0.95);
+}
+
+.suggested-recipe-container {
+  color:#475467;
+  line-height: 28px;
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+
+.suggested-recipe-container ul li, .suggested-recipe-container ol li {
+  margin-bottom: 8px;
+}
+  
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
