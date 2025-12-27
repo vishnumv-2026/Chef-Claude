@@ -1,5 +1,6 @@
 {
   "name": "chefs-project",
+  "homepage": "https://vishnumv-2026.github.io/Chef-Claude/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,13 +8,14 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
-    "gh-pages": "^6.3.0",
     "node-fetch": "^3.3.2",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
